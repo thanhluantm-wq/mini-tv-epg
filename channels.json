@@ -1,0 +1,11 @@
+{
+  "vtv": [
+    { "code": "VTV1", "name": "Thoi su", "freq": "CH 01", "epg": "Ban tin 12h", "accent": "07E0" }
+  ],
+  "qt": [
+    { "code": "CNN", "name": "World", "freq": "SAT 12.1", "epg": "Live Feed", "accent": "F800" }
+  ],
+  "local": [
+    { "code": "HANOI1", "name": "Ha Noi", "freq": "CH 21", "epg": "Tin trua", "accent": "FD20" }
+  ]
+}
